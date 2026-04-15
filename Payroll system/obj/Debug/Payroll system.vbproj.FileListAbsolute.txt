@@ -1,0 +1,13 @@
+C:\Users\Kanny\source\repos\Payroll system\Payroll system\bin\Debug\Payroll system.exe.config
+C:\Users\Kanny\source\repos\Payroll system\Payroll system\bin\Debug\Payroll system.exe
+C:\Users\Kanny\source\repos\Payroll system\Payroll system\bin\Debug\Payroll system.pdb
+C:\Users\Kanny\source\repos\Payroll system\Payroll system\bin\Debug\Payroll system.xml
+C:\Users\Kanny\source\repos\Payroll system\Payroll system\obj\Debug\Payroll system.vbproj.AssemblyReference.cache
+C:\Users\Kanny\source\repos\Payroll system\Payroll system\obj\Debug\Payroll_system.Form1.resources
+C:\Users\Kanny\source\repos\Payroll system\Payroll system\obj\Debug\Payroll_system.Resources.resources
+C:\Users\Kanny\source\repos\Payroll system\Payroll system\obj\Debug\Payroll system.vbproj.GenerateResource.cache
+C:\Users\Kanny\source\repos\Payroll system\Payroll system\obj\Debug\Payroll system.vbproj.CoreCompileInputs.cache
+C:\Users\Kanny\source\repos\Payroll system\Payroll system\obj\Debug\Payroll system.exe
+C:\Users\Kanny\source\repos\Payroll system\Payroll system\obj\Debug\Payroll system.xml
+C:\Users\Kanny\source\repos\Payroll system\Payroll system\obj\Debug\Payroll system.pdb
+C:\Users\Kanny\source\repos\Payroll system\Payroll system\obj\Debug\Payroll_system.login.resources
